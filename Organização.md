@@ -24,10 +24,10 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC.
 
 - 212007153 - Luis Felipe Hilário Carmona (Luis-Moon)
     - Issues 4 e 15
-    - Não foi possível terminar a issue 4 a tempo da sprint 2
 
 - 200028880 - Wallace Ben Teng Lin Wu (wallacelw)
     - Issues 1, 6, 11 e 16
 
 **Qual a política de branching utilizada pelo grupo?** 
+
 - Branching da main por feature
